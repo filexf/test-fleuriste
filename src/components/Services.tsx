@@ -19,7 +19,7 @@ const Services = () => {
         "https://images.unsplash.com/photo-1523438885200-e635ba2c371e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80",
     },
     {
-      title: "Décoration d&apos;Intérieur",
+      title: "Décoration d'Intérieur",
       description:
         "Des plantes et arrangements floraux pour embellir votre espace de vie ou de travail.",
       icon: "/icons/interior.svg",
@@ -29,7 +29,7 @@ const Services = () => {
     {
       title: "Ateliers & Cours",
       description:
-        "Apprenez l&apos;art floral avec nos ateliers et cours pour tous les niveaux.",
+        "Apprenez l'art floral avec nos ateliers et cours pour tous les niveaux.",
       icon: "/icons/workshop.svg",
       imageSrc:
         "https://images.unsplash.com/photo-1708519655503-f8b8a08bdf35?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
